@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Design Resource Hub - Website Optimization</title>
+    <meta name="description" content="Web Design Resource Hub Website Optimization Page">
+    <link rel="stylesheet" href="css/stylesheet.min.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    <div class = "container">
+    <nav class="flexbox-nav">
+        <ul>
+            <li><a href="index.html">home</a></li>
+            <li><a href="web-topics.html">web topics</a></li>
+            <li><a href="contact.html">contact</a></li>
+        </ul>
+    </nav>
+
+    <header> 
+    
+    
+    <h1>Web Design Resource Hub</h1>
+  </header>
+<aside>
+    <nav>
+        <ul>
+            <li><a href="user-experience.html">User Experience Design</a></li>
+            <li><a href="accessibility.html">Accessibility and Inclusive Design</a></li>
+            <li><a href="security.html">Web Application Security</a></li>
+            <li><a href="optimization.html">Website Optimization</a></li>
+            <li><a href="responsive-design.html">Responsive Design</a></li>
+        </ul>
+    </nav>
+</aside>
+<main id="main-content" tabindex="-1">
+    
+        <h2>Website Optimization</h2>
+
+        <img class="web-topic-main-image" src="images/optimization-800.webp" alt="hands typing on a keyboard" fetchpriority="high" width="800" height="534">
+
+        <section>
+            <div class="section-content">
+        <h3>Summary of Concept</h3>
+        <p>Web performance consists of methods, tools, and best practices to improve webpage performance, such as page speed and responsiveness. Optimization positively affects user experience and search engine optimization. Optimization can be implemented at different layers, such as the application, server, and database layer. </p>
+
+<p>The core web vitals are three performance metrics that measure how fast a page feels to the user and are also a direct SEO ranking factor. These core web vitals are Largest Contentful Paint(LCP), a measure of how fast main content loads; Interaction to Next Paint(INP), how fast the page reacts to a click, keypress, or tap; and Cumulative Layout Shift,(CLS); whether elements change position while loading.Google PageSpeed Insights can be used to view performance metrics.</p>
+
+            </div>        
+</section>
+
+        <section>
+            <div class="section-content">
+            <h3>Additional Insights</h3>
+            <h4>WPO - Some Tips</h4>
+
+<ul>
+
+<li>
+<ul>
+<h4>For a LCP score of under 2.5 seconds: </h4>
+
+<li>Use WebP and AVIF formats for images instead of JPEG and PNG to decrease file size while maintaining visual quality and set explicit dimensions for images so the browser can allocate space quickly while downloading.</li>
+
+<li>Use high-priority loading on above-the-fold images : &lt;img fetchprioity="high&gt;.</li>
+
+<li>Set -enable caching and CDNs- serve static assets through a content delivery network and use browser caching to reduce response time of server.</li>
+</ul>
+</li>
+
+<li>
+<ul>
+<h4>For an INP score under 200 milliseconds:</h4>
+
+<li>Break up heavy javaScript functions into smaller asynchronous tasks using setTimeout() to avoid blocking the main thread.</li>
+<li>Defer non-essential JavaScript scripts using defer or async tags.</li> 
+<li>Remove unused CSS and third party scripts.</li> 
+</ul>
+</li>
+
+
+<li>
+<h4>For a CLS score under 0.1:</h4>
+<ul>
+<li>Set explicit width and height for images and media or use CSs aspect ratio properties (aspect-ratio: 16/9) to prevent layout shifts during page load.</li> 
+
+<li>Preload custom web fonts with font-display:swap or font-display:optional is CSS to prevent flashes of unstyled text when external fonts load.</li> 
+
+<li>Do not insert new dynamic elements above existing layouts, insert below current content or animate them using transform properties vs top/height property changes.</li>
+</ul>
+</li>
+
+</ul>
+
+            </div>
+        </section>
+
+        <section>
+            <div class="section-content">
+            <h3>Further Resources</h3>
+                <ul>
+            <li><a href="https://developers.google.com/search/docs/appearance/core-web-vitals" target="_blank" rel="noopener noreferrer">Core Web Vitals</a></li>
+
+<li><a href="https://pagespeed.web.dev/" target="_blank" rel="noopener noreferrer">Google Page Speed Insights</a></li>
+
+<li><a href="https://web.dev/articles/vitals" target="_blank" rel="noopener noreferrer">Web Vitals Information</a></li>
+
+<li><a href="https://web.dev/articles/optimize-cwv-business" target="_blank" rel="noopener noreferrer">Optimizing Websites</a></li>
+
+<li><a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Performance/Measuring_performance" target="_blank" rel="noopener noreferrer">Measuring Performance</a></li>
+                </ul>
+            </div>
+        </section>
+<a href="web-topics.html">Explore all Web Topics</a>   
+
+
+</main> 
+
+<footer> &copy; 2026 Michelle Henderson
+</footer> 
+</div>
+</body>
+</html>

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Design Resource Hub - Responsive Design</title>
+    <meta name="description" content="Web Design Resource Hub Responsive Design Page">
+    <link rel="stylesheet" href="css/stylesheet.min.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    <div class = "container">
+    <nav class="flexbox-nav">
+        <ul>
+            <li><a href="index.html">home</a></li>
+            <li><a href="web-topics.html">web topics</a></li>
+            <li><a href="contact.html">contact</a></li>
+        </ul>
+    </nav>
+
+    <header> 
+    
+    
+    <h1>Web Design Resource Hub</h1>
+  </header>
+<aside>
+    <nav>
+        <ul>
+            <li><a href="user-experience.html">User Experience Design</a></li>
+            <li><a href="accessibility.html">Accessibility and Inclusive Design</a></li>
+            <li><a href="security.html">Web Application Security</a></li>
+            <li><a href="optimization.html">Website Optimization</a></li>
+            <li><a href="responsive-design.html">Responsive Design</a></li>
+        </ul>
+    </nav>
+</aside>
+<main id="main-content" tabindex="-1">
+    
+        <h2>Responsive Design</h2>
+
+        <img class="web-topic-main-image" src="images/responsive-800.webp" alt="web design wire frames" fetchpriority="high" width="800" height="533">
+
+        <section>
+            <div class="section-content">
+        <h3>Summary of Concept</h3>
+<p>Responsive design focuses on making web content appear best depending on which device is being used. Layouts are designed to be adaptable depending on factors such as screen size, input types, and device and browser abilities (Frain, 2022). The main goal of responsive design is to make web content accessible to a wider range of users.</p>
+
+<p>The main features of responsive design are using a flexible layout with CSS Flexbox-a one dimensional layout system, and/or CSS Grid layout-a two dimensional layout system modules, flexible images and media, and media queries. A mobile-first approach is recommended, which is designing for smallest viewports (screen-size) first, then larger ones. Progressive Enhancement is another concept of responsive web design, which is designing a functional website for older browsers to start, then adding more features for more advanced browsers.
+<br> Reference: Responsive Design with HTML 5 and CSS by Ben Frain, 2022</p>
+            </div>        
+</section>
+
+        <section>
+            <div class="section-content">
+            <h3>Additional Insights</h3>
+  <ul>
+<li>CSS grid and CSS flexbox can be used independently or together. For example, using Grid for the layout of the whole page while using flexbox to style  individual sections such as a nav bar.</li> 
+
+<li>The viewport meta tag is key for responsive websites, and is coded in the head section of the html : 
+&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;. </li>
+
+<li>Media queries in the CSS stylesheet apply CSS rules based on factors such as screen size. Breakpoints within the media query are a viewport width or height at which the design, such as layout changes:
+<br>
+Example:
+@media (min-width: 1024px) { .container { flex-direction: row; /* Switch to side-by-side columns */ }.</li>
+
+<li>
+Images can be made responsive using img {max-width:100%; height:auto;} rule in the CSS stylesheet.</li>
+</ul>
+
+            </div>
+        </section>
+
+        <section>
+            <div class="section-content">
+            <h3>Further Resources</h3>
+            <ul>
+
+<li><a href="https://www.figma.com/resource-library/responsive-website-design/" target="_blank" rel="noopener noreferrer">Responsive Design Introduction</a></li>
+
+<li><a href="https://www.w3schools.com/css/css_rwd_intro.asp" target="_blank" rel="noopener noreferrer">Responsive Design How-To</a></li>
+
+<li><a href="https://www.w3schools.com/css/css3_flexbox.asp" target="_blank" rel="noopener noreferrer">CSS Flexbox Explained</a></li>
+
+<li><a href="https://www.w3schools.com/css/css_grid.asp" target="_blank" rel="noopener noreferrer">CSS Grid Explained</a></li>
+
+<li><a href="https://www.contentful.com/blog/css-frameworks/" target="_blank" rel="noopener noreferrer">CSS Frameworks for 2026</a></li>
+</ul>
+
+            </div>
+        </section>
+<a href="web-topics.html">Explore all Web Topics</a>   
+
+
+</main> 
+
+<footer> &copy; 2026 Michelle Henderson
+</footer> 
+</div>
+</body>
+</html>
